@@ -41,7 +41,7 @@ Un système de gestion complet pour salle de sport avec interface moderne et res
 
 1. **Cloner le projet**
    ```bash
-   git clone [url-du-repo]
+   git clone https://github.com/Saad-Ael/Gym-Lahwachma_Dashboard-de-Gestion.git
    cd gym-lahwachma
    ```
 
@@ -181,3 +181,4 @@ GitHub: https://github.com/Saad-Ael
 ### 📄 License
 
 Ce projet a été réalisé pour le Gym Lahwachma à des fins pédagogiques. Toutes les données et informations sur les membres sont des images utilisées à titre d'exemple uniquement.
+
